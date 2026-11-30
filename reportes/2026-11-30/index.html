@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Doña Lú · Reporte de campañas · 30 nov 2026</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,600;0,800;1,400&family=Archivo:wdth,wght@62..125,400..800&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#0F3B26;--costal:#D3BD93;--papel:#EEE5D2;--kraft:#C9AE80;--tinta:#1B1915;--barro:#9A4A2E;--azul:#2B4C6F;--sub:#4a4238;--ln:rgba(27,25,21,.18);
+--slab:'Bitter',Georgia,serif;--grot:'Archivo',Arial,sans-serif;--sten:'Saira Stencil One','Archivo',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4;margin:0}
+html{background:#d9d0bd}
+body{font:400 10.5pt/1.5 var(--grot);font-variation-settings:"wdth" 92;color:var(--tinta);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;min-height:297mm;margin:0 auto 10mm;background:var(--papel);position:relative;padding:20mm 18mm 22mm;overflow:hidden;page-break-after:always;break-after:page}
+.pg:last-child{page-break-after:auto;break-after:auto}
+@media print{html{background:none}.pg{margin:0;height:297mm}}
+.mh{display:flex;justify-content:space-between;align-items:center;border-bottom:1.5px solid var(--tinta);padding-bottom:4mm;margin-bottom:9mm}
+.mh img{height:9mm}
+.mh span,.kick{font:700 7.5pt/1 var(--grot);font-variation-settings:"wdth" 78;letter-spacing:.2em;text-transform:uppercase}
+.mh span{color:var(--sub)}
+.pie{position:absolute;left:18mm;right:18mm;bottom:10mm;display:flex;justify-content:space-between;font:600 7pt/1 var(--grot);letter-spacing:.18em;text-transform:uppercase;color:var(--sub)}
+.pie b{font:400 11pt/1 var(--sten);letter-spacing:.04em;color:var(--barro)}
+.kick{color:var(--barro);display:block;margin-bottom:3mm}
+h1{font:800 34pt/1 var(--slab);letter-spacing:-.025em}
+h1 i,h2 i{font-weight:400;color:var(--barro)}
+h2{font:800 21pt/1.08 var(--slab);letter-spacing:-.02em;margin-bottom:4mm}
+h3{font:700 11.5pt/1.25 var(--slab);margin:6mm 0 2mm}
+p{margin-bottom:3mm;max-width:165mm}
+.lead{font:400 12.5pt/1.5 var(--grot);font-variation-settings:"wdth" 92;color:var(--sub)}
+small,.nota{font-size:8.5pt;color:var(--sub)}
+/* portada */
+.port{background:var(--verde);color:var(--papel);display:flex;flex-direction:column}
+.port .mh{border-color:rgba(211,189,147,.5)}
+.port .mh span{color:var(--costal)}
+.port .mh img{filter:brightness(0) saturate(100%) invert(84%) sepia(16%) saturate(536%) hue-rotate(354deg) brightness(92%)}
+.port h1{font-size:46pt;color:var(--papel);margin:28mm 0 6mm}
+.port h1 i{color:var(--costal)}
+.port .lead{color:var(--kraft);max-width:140mm}
+.port .estado{margin-top:auto;border:1.5px solid var(--costal);padding:6mm 7mm;display:grid;grid-template-columns:auto 1fr;gap:5mm;align-items:center}
+.port .estado .dot{width:5mm;height:5mm;border-radius:50%;background:var(--barro);box-shadow:0 0 0 2mm rgba(154,74,46,.35)}
+.port .estado b{font:800 13pt/1.2 var(--slab);color:var(--papel);display:block}
+.port .estado span{color:var(--kraft);font-size:10pt}
+.port .cifras{display:grid;grid-template-columns:repeat(3,1fr);margin:auto 0 10mm;border-top:1px solid rgba(211,189,147,.45)}
+.port .cifras>div{padding:6mm 0 0}
+.port .cifras b{font:400 30pt/1 var(--sten);color:var(--costal);display:block;margin-bottom:2mm}
+.port .cifras span{font:600 8pt/1 var(--grot);letter-spacing:.16em;text-transform:uppercase;color:var(--kraft)}
+.port .estado{margin-top:0}
+.port .pie{color:var(--costal)}.port .pie b{color:var(--costal)}
+/* kpis */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--tinta);border-bottom:1.5px solid var(--tinta);margin:6mm 0 7mm}
+.kpis>div{padding:5mm 3mm 5mm 0;border-right:1px solid var(--ln)}
+.kpis>div:last-child{border-right:0;padding-left:4mm}
+.kpis>div+div{padding-left:4mm}
+.kpis .n{font:400 24pt/1 var(--sten);color:var(--verde);display:block;margin-bottom:2mm;white-space:nowrap}
+.kpis .n.al{color:var(--barro)}
+.kpis span{font:600 8pt/1.3 var(--grot);letter-spacing:.06em;text-transform:uppercase;color:var(--sub)}
+.caja{background:#e6dcc5;border-left:3px solid var(--barro);padding:5mm 6mm;margin:5mm 0}
+.caja.v{border-color:var(--verde)}
+.caja b{font-family:var(--slab)}
+/* tablas */
+table{width:100%;border-collapse:collapse;margin:3mm 0 4mm;font-size:9.5pt}
+th{font:700 7.2pt/1.2 var(--grot);letter-spacing:.12em;text-transform:uppercase;color:var(--sub);text-align:right;padding:2.2mm 2mm;border-bottom:1.5px solid var(--tinta)}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td{padding:2.4mm 2mm;border-bottom:1px solid var(--ln);text-align:right;font-variant-numeric:tabular-nums}
+tr.tot td{border-top:1.5px solid var(--tinta);border-bottom:0;font-weight:700}
+td .tag{display:inline-block;font:700 6.8pt/1 var(--grot);letter-spacing:.1em;text-transform:uppercase;padding:1.2mm 2mm;border-radius:1mm;margin-left:2mm;vertical-align:1px}
+.tag.ok{background:var(--verde);color:var(--papel)}.tag.al{background:var(--barro);color:var(--papel)}
+/* barras */
+.bar{display:grid;grid-template-columns:30mm 1fr 30mm;gap:3mm;align-items:center;padding:1.8mm 0;border-bottom:1px solid var(--ln);font-size:9.5pt}
+.bar .t{height:5mm;background:rgba(15,59,38,.12);position:relative}
+.bar .t i{position:absolute;left:0;top:0;bottom:0;background:var(--verde)}
+.bar .t i.al{background:var(--barro)}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:8mm}
+/* embudo */
+.emb{display:grid;gap:2mm;margin:4mm 0 6mm}
+.emb>div{display:grid;grid-template-columns:34mm 1fr;align-items:center;gap:4mm}
+.emb .b{height:11mm;background:var(--verde);color:var(--papel);display:flex;align-items:center;padding:0 4mm;font:400 13pt/1 var(--sten)}
+.emb .b.al{background:var(--barro)}
+.emb span{font:600 8.5pt/1.25 var(--grot);text-transform:uppercase;letter-spacing:.06em;color:var(--sub)}
+/* listas */
+ol.num{list-style:none;counter-reset:n;margin:2mm 0}
+ol.num>li{counter-increment:n;display:grid;grid-template-columns:11mm 1fr;gap:2mm;padding:2.6mm 0;border-bottom:1px solid var(--ln)}
+ol.num>li::before{content:counter(n,decimal-leading-zero);font:400 14pt/1 var(--sten);color:var(--barro)}
+ol.num b{font:700 10.5pt/1.3 var(--slab);display:block;margin-bottom:1mm}
+ul.pun{margin:1mm 0 3mm 4.5mm}ul.pun li{margin-bottom:1.2mm}
+.chat{display:grid;grid-template-columns:1fr 1fr;gap:6mm;margin:2mm 0 1mm}
+.chat>div{border:1px solid var(--ln);padding:4mm 5mm;background:#f4eddd}
+.chat .ttl{font:700 7.5pt/1 var(--grot);letter-spacing:.16em;text-transform:uppercase;margin-bottom:3mm;display:block}
+.chat .antes .ttl{color:var(--barro)}.chat .ahora .ttl{color:var(--verde)}
+.burb{background:#fff;border-radius:2.5mm;padding:2mm 3.2mm;margin-bottom:1.6mm;font-size:8.6pt;line-height:1.35;box-shadow:0 .3mm 0 rgba(0,0,0,.08)}
+.burb.btn{background:transparent;border:1px solid var(--azul);color:var(--azul);text-align:center;font-weight:600;padding:1.8mm}
+.check{display:grid;grid-template-columns:7mm 1fr;gap:2mm;padding:2.6mm 0;border-bottom:1px solid var(--ln)}
+.check::before{content:"";width:4.2mm;height:4.2mm;border:1.5px solid var(--verde);margin-top:.6mm}
+</style>
+</head>
+<body>
+
+<!-- 1 · PORTADA -->
+<section class="pg port">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Reporte de campañas · Nº 01</span></header>
+  <span class="kick" style="color:var(--costal)">Black Weekend y kits de Navidad · Meta Ads</span>
+  <h1>Lo que aprendimos<br><i>este fin de semana.</i></h1>
+  <p class="lead">Resultados de las campañas del sábado 28 al lunes 30 de noviembre de 2026: qué funcionó, dónde se nos quedó la venta y qué proponemos ajustar antes de volver a invertir.</p>
+  <div class="cifras"><div><b>$305.599</b><span>invertidos</span></div><div><b>101</b><span>conversaciones</span></div><div><b>1</b><span>venta confirmada</span></div></div>
+  <div class="estado"><i class="dot"></i><div><b>Campañas pausadas desde el lunes 30 de noviembre</b><span>Las seis campañas, incluida Cyber Week, quedan detenidas hasta acordar los ajustes con ustedes. No se está gastando pauta.</span></div></div>
+  <footer class="pie"><span>We Rock para Doña Lú Coffee · Corte: 30 nov 2026</span><b>01</b></footer>
+</section>
+
+<!-- 2 · RESUMEN -->
+<section class="pg">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Resumen</span></header>
+  <span class="kick">En una página</span>
+  <h2>Los anuncios trajeron conversaciones.<br><i>La venta no se cerró en el chat.</i></h2>
+  <div class="kpis">
+    <div><b class="n">$305.599</b><span>Invertidos en pauta<br>28 a 30 nov</span></div>
+    <div><b class="n">101</b><span>Conversaciones<br>iniciadas</span></div>
+    <div><b class="n">$3.026</b><span>Costo promedio<br>por conversación</span></div>
+    <div><b class="n al">1</b><span>Venta confirmada<br>en el grupo</span></div>
+  </div>
+  <p>En dos días y medio, 101 personas escribieron a Doña Lú desde los anuncios, a un costo de $1.800 a $7.500 por conversación según el kit. Es una cifra sana para captar interés. El problema está en lo que pasa después: de esas 101 conversaciones tenemos registrada una sola venta.</p>
+  <div class="caja"><b>Costo por venta hoy: $305.599 por un pedido de $70.000.</b> Con ese resultado no tiene sentido seguir invirtiendo igual, por eso pausamos todo el 30 de noviembre. Si hubo más ventas que no se reportaron en el grupo, este número baja y lo corregimos.</div>
+  <h3>Qué nos dicen los datos</h3>
+  <ol class="num">
+    <li><div><b>El Kit Fique es el que más interés genera, y al menor costo.</b>Entre Black Weekend y Kit Fique suman 68 de las 101 conversaciones, a unos $1.900 cada una. El Kit Baúl y Empresas cuestan entre $5.200 y $7.500 por conversación.</div></li>
+    <li><div><b>El 89 % de las conversaciones vino de Facebook.</b>Instagram costó $39.349 y trajo 4. Audience Network (apps y sitios externos) gastó $14.650 sin traer ninguna.</div></li>
+    <li><div><b>Escriben todas las edades; los mayores de 65 son los que más escriben.</b>26 conversaciones de 65+ y 24 de 25 a 34 años. Mujeres y hombres, 50 y 50.</div></li>
+    <li><div><b>La venta se pierde en la conversación.</b>Demasiados mensajes automáticos, botones que piden comprar antes de que la persona conozca el producto, el envío sin precio claro y ningún seguimiento a quien deja de responder.</div></li>
+  </ol>
+  <footer class="pie"><span>Doña Lú · Reporte de campañas · 30 nov 2026</span><b>02</b></footer>
+</section>
+
+<!-- 3 · POR CAMPAÑA Y POR DÍA -->
+<section class="pg">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Resultados por campaña</span></header>
+  <span class="kick">La prueba de cinco campañas</span>
+  <h2>Cada kit tuvo su propio presupuesto<br><i>para ver cuál responde mejor.</i></h2>
+  <table>
+    <thead><tr><th>Campaña</th><th>Conversaciones</th><th>Costo / conv.</th><th>Invertido</th><th>Impresiones</th><th>Personas alcanzadas</th></tr></thead>
+    <tbody>
+      <tr><td>Black Weekend · Kit Fique 3×2<span class="tag ok">Mejor</span></td><td>50</td><td>$1.907</td><td>$95.345</td><td>14.925</td><td>10.009</td></tr>
+      <tr><td>Kit Fique<span class="tag ok">Mejor</span></td><td>18</td><td>$1.791</td><td>$32.230</td><td>4.831</td><td>3.772</td></tr>
+      <tr><td>Kit Canasta</td><td>13</td><td>$4.069</td><td>$52.898</td><td>5.355</td><td>4.003</td></tr>
+      <tr><td>Regalos para empresas</td><td>11</td><td>$5.203</td><td>$57.231</td><td>2.494</td><td>1.837</td></tr>
+      <tr><td>Kit Baúl<span class="tag al">Más costoso</span></td><td>9</td><td>$7.544</td><td>$67.895</td><td>3.190</td><td>2.648</td></tr>
+      <tr><td>Cyber Week (no alcanzó a salir)</td><td>—</td><td>—</td><td>$0</td><td>—</td><td>—</td></tr>
+      <tr class="tot"><td>Total</td><td>101</td><td>$3.026</td><td>$305.599</td><td>30.795</td><td>—</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">Presupuestos diarios: Black Weekend $50.000, Kit Baúl $35.000, Empresas $30.000, Kit Canasta $25.000, Kit Fique $15.000 (total $155.000 al día). Meta puede gastar un poco más un día y compensarlo otro. El alcance no se suma entre campañas porque una persona puede ver varias.</p>
+  <h3>Día a día</h3>
+  <table>
+    <thead><tr><th>Día</th><th>Conversaciones</th><th>Costo / conv.</th><th>Invertido</th></tr></thead>
+    <tbody>
+      <tr><td>Sábado 28 nov · arranque en la mañana</td><td>43</td><td>$3.033</td><td>$130.426</td></tr>
+      <tr><td>Domingo 29 nov · día completo</td><td>54</td><td>$2.970</td><td>$160.388</td></tr>
+      <tr><td>Lunes 30 nov · hasta la pausa</td><td>4</td><td>$3.696</td><td>$14.785</td></tr>
+      <tr class="tot"><td>Total</td><td>101</td><td>$3.026</td><td>$305.599</td></tr>
+    </tbody>
+  </table>
+  <div class="caja v"><b>Referencia:</b> la campaña anterior (Ventas Kits de Navidad, un solo anuncio para todos los kits) gastó $79.892 el 26 de noviembre y trajo 22 conversaciones, a $3.631 cada una. Separar por kit bajó el costo por conversación del Kit Fique a la mitad.</div>
+  <footer class="pie"><span>Doña Lú · Reporte de campañas · 30 nov 2026</span><b>03</b></footer>
+</section>
+
+<!-- 4 · QUIÉN ESCRIBE Y DÓNDE -->
+<section class="pg">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Público y plataformas</span></header>
+  <span class="kick">Quién escribe y desde dónde</span>
+  <h2>Facebook trae casi todo.<br><i>Audience Network no trajo nada.</i></h2>
+  <h3>Por plataforma · conversaciones e inversión</h3>
+  <div class="bar"><span>Facebook</span><div class="t"><i style="width:89%"></i></div><span class="v">90 · $217.557</span></div>
+  <div class="bar"><span>Estados de WhatsApp</span><div class="t"><i style="width:7%"></i></div><span class="v">7 · $33.536</span></div>
+  <div class="bar"><span>Instagram</span><div class="t"><i class="al" style="width:4%"></i></div><span class="v">4 · $39.349</span></div>
+  <div class="bar"><span>Audience Network</span><div class="t"><i class="al" style="width:.6%"></i></div><span class="v">0 · $14.650</span></div>
+  <p class="nota" style="margin-top:2mm">Costo por conversación: Facebook $2.417 · Estados de WhatsApp $4.791 · Instagram $9.837. Audience Network son apps y sitios fuera de Meta: $14.650 sin resultados, casi todo en Kit Canasta. Los estados de WhatsApp funcionaron en Kit Baúl (6 de sus 9 conversaciones).</p>
+  <div class="dos">
+    <div>
+      <h3>Por edad</h3>
+      <div class="bar"><span>25 a 34</span><div class="t"><i style="width:92%"></i></div><span class="v">24 · $2.840</span></div>
+      <div class="bar"><span>35 a 44</span><div class="t"><i class="al" style="width:58%"></i></div><span class="v">15 · $4.049</span></div>
+      <div class="bar"><span>45 a 54</span><div class="t"><i style="width:77%"></i></div><span class="v">20 · $2.903</span></div>
+      <div class="bar"><span>55 a 64</span><div class="t"><i style="width:62%"></i></div><span class="v">16 · $3.032</span></div>
+      <div class="bar"><span>65 y más</span><div class="t"><i style="width:100%"></i></div><span class="v">26 · $2.691</span></div>
+      <p class="nota" style="margin-top:2mm">Conversaciones · costo por conversación.</p>
+    </div>
+    <div>
+      <h3>Por sexo</h3>
+      <div class="bar"><span>Mujeres</span><div class="t"><i style="width:100%"></i></div><span class="v">50 · $3.406</span></div>
+      <div class="bar"><span>Hombres</span><div class="t"><i style="width:100%"></i></div><span class="v">50 · $2.591</span></div>
+      <p class="nota" style="margin-top:2mm">Meta invirtió más en mujeres ($170.307 contra $129.561) por el mismo número de conversaciones. En Empresas, 9 de 11 fueron mujeres.</p>
+    </div>
+  </div>
+  <div class="caja"><b>Lectura:</b> el anuncio llega sobre todo a usuarios de Facebook, con mucho peso de mayores de 55. Es un público que escribe con facilidad, pero que también toca el botón por curiosidad. Hay que afinar a quién le hablamos y con qué mensaje, no solo cuánto invertimos.</div>
+  <footer class="pie"><span>Doña Lú · Reporte de campañas · 30 nov 2026</span><b>04</b></footer>
+</section>
+
+<!-- 5 · DIAGNÓSTICO -->
+<section class="pg">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Diagnóstico</span></header>
+  <span class="kick">Dónde se queda la venta</span>
+  <h2>El embudo se rompe<br><i>entre el saludo y el pedido.</i></h2>
+  <div class="emb">
+    <div><span>Vieron el anuncio</span><div class="b" style="width:100%">30.795 impresiones</div></div>
+    <div><span>Escribieron</span><div class="b" style="width:62%">101 conversaciones</div></div>
+    <div><span>Compraron</span><div class="b al" style="width:14%">1</div></div>
+  </div>
+  <ol class="num">
+    <li><div><b>Demasiados mensajes automáticos.</b>La persona recibe el saludo del anuncio, la respuesta automática del botón y los mensajes del WhatsApp Business, uno tras otro. Diana lo vio en los chats: "estos mensajes automáticos están saliendo muchas veces". Se siente como hablar con una máquina.</div></li>
+    <li><div><b>Botones que piden comprar antes de convencer.</b>"Quiero los 3 Kit Fique por $70.000" se toca con un dedo y cuenta como conversación, pero muchas veces es curiosidad. Después llega la pregunta "¿para dónde lo despachamos?" y la persona no responde: "todos han sido contestados, pero se quedan en el mensaje".</div></li>
+    <li><div><b>El envío no estaba claro.</b>Un cliente creyó que el envío venía incluido. Bogotá y la Sabana cuesta $20.000, y ese valor no aparece desde el primer mensaje.</div></li>
+    <li><div><b>Sin seguimiento.</b>A quien deja de responder no se le vuelve a escribir. WhatsApp permite hacerlo durante las 24 horas siguientes a su último mensaje.</div></li>
+    <li><div><b>Messenger sin revisar.</b>Cuatro personas escribieron por Messenger y solo recibieron la respuesta automática.</div></li>
+    <li><div><b>Nos están viendo como "un café más".</b>Así lo dijo Diana, y tiene razón: los anuncios y el bot hablaron primero de precio y de 3×2. La finca, la familia, la cosecha a mano y los tres procesos, que son lo que nadie más tiene, quedaron en segundo plano.</div></li>
+  </ol>
+  <footer class="pie"><span>Doña Lú · Reporte de campañas · 30 nov 2026</span><b>05</b></footer>
+</section>
+
+<!-- 6 · AJUSTES -->
+<section class="pg">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Ajustes propuestos</span></header>
+  <span class="kick">Para revisar con ustedes antes de reactivar</span>
+  <h2>Menos bot, más conversación.<br><i>Primero la finca, después el precio.</i></h2>
+  <div class="chat">
+    <div class="antes"><span class="ttl">Hoy</span>
+      <div class="burb">¡Hola! Tenemos el pague 2, lleve 3 por $70.000…</div>
+      <div class="burb btn">Quiero los 3 Kit Fique por $70.000</div>
+      <div class="burb btn">Quiero ver los otros kits</div>
+      <div class="burb">Respuesta automática + mensaje de bienvenida del WhatsApp</div>
+    </div>
+    <div class="ahora"><span class="ttl">Propuesta</span>
+      <div class="burb">Hola, soy del equipo de Doña Lú. Nuestro café lo cultivamos y recogemos a mano en la finca Danubio, en Risaralda. ¿Es para regalar o para disfrutarlo tú?</div>
+      <div class="burb btn">¿Qué trae el Kit Fique?</div>
+      <div class="burb btn">Es para un regalo, ¿qué me recomiendan?</div>
+      <div class="burb btn">¿Envían a mi ciudad?</div>
+    </div>
+  </div>
+  <ol class="num">
+    <li><div><b>Un solo mensaje automático.</b>Se queda el saludo del anuncio y se apagan las respuestas automáticas de los botones y el mensaje de bienvenida del WhatsApp de ventas. Responde siempre una persona.</div></li>
+    <li><div><b>Guion de conversación con técnicas de venta.</b>Dar antes de pedir (video de la finca), preguntar para quién es, recomendar un solo kit, dar el total con envío y cerrar con dos opciones ("¿Lavado o Honey?"). Seguimiento a las 2 horas y antes de las 24, con mensajes listos para copiar.</div></li>
+    <li><div><b>Anuncios con la historia primero.</b>La finca, la familia y los tres procesos abren el anuncio, y el precio va después. Proponemos dejar los descuentos después de Cyber Week y vender la Navidad como edición de la finca.</div></li>
+    <li><div><b>Ubicaciones y público.</b>Quitar Audience Network, probar Instagram con su propio mensaje y apuntar a quienes valoran el café de origen y el regalo, en las zonas donde se entrega fácil.</div></li>
+    <li><div><b>Presupuesto donde hay respuesta.</b>Más peso al Kit Fique, menos al Kit Baúl. Empresas se mantiene, y se complementa con contacto directo a hoteles y compañías con el catálogo (Casas que honran).</div></li>
+    <li><div><b>Volver a quienes ya escribieron.</b>Un público con las 101 personas que conversaron, con un mensaje de recordación y prueba real (la primera venta, fotos de pedidos entregados).</div></li>
+  </ol>
+  <footer class="pie"><span>Doña Lú · Reporte de campañas · 30 nov 2026</span><b>06</b></footer>
+</section>
+
+<!-- 7 · LO QUE NECESITAMOS -->
+<section class="pg">
+  <header class="mh"><img src="../../assets/wordmark.svg" alt="Doña Lú"><span>Siguientes pasos</span></header>
+  <span class="kick">Para reactivar con confianza</span>
+  <h2>Lo que necesitamos<br><i>de parte de Doña Lú.</i></h2>
+  <div class="check"><div><b>Sus comentarios sobre este reporte y los ajustes.</b> Reactivamos solo cuando estemos de acuerdo.</div></div>
+  <div class="check"><div><b>Cuántas ventas se cerraron de verdad desde el sábado</b>, de qué kit y por qué canal. Sin ese dato no sabemos qué escalar.</div></div>
+  <div class="check"><div><b>El valor del envío fuera de Bogotá y la Sabana</b>, para darlo desde el primer mensaje.</div></div>
+  <div class="check"><div><b>Apagar el mensaje de bienvenida y las respuestas automáticas</b> del WhatsApp de ventas (322 470 2667).</div></div>
+  <div class="check"><div><b>Datos del café para la ficha de cata:</b> altura, variedad, notas de cada proceso y si se tuesta por pedido. Solo datos reales.</div></div>
+  <div class="check"><div><b>Un video corto de Doña Lú o la familia en la finca</b>, grabado con el celular. Es lo que nos separa de "un café más".</div></div>
+  <div class="check"><div><b>Escribirles hoy a quienes preguntaron y no compraron.</b> Les dejamos los mensajes listos en el grupo.</div></div>
+  <h3>Cómo vamos a medir la próxima etapa</h3>
+  <table>
+    <thead><tr><th>Indicador</th><th>Hoy</th><th>Meta al reactivar</th></tr></thead>
+    <tbody>
+      <tr><td>Conversaciones que terminan en venta</td><td>1 de 101</td><td>1 de cada 10</td></tr>
+      <tr><td>Pauta por cada venta</td><td>$305.599</td><td>Cerca de $30.000</td></tr>
+      <tr><td>Tiempo de primera respuesta humana</td><td>Sin medir</td><td>Menos de 5 minutos</td></tr>
+      <tr><td>Reporte de ventas en el grupo</td><td>Ocasional</td><td>Cada noche</td></tr>
+    </tbody>
+  </table>
+  <p class="nota">La meta de pauta por venta es una referencia para decidir, no una promesa: se ajusta con el margen real de cada kit, que aún no tenemos.</p>
+  <footer class="pie"><span>We Rock · werock.space · Fuente: Meta Ads Manager · 30 nov 2026</span><b>07</b></footer>
+</section>
+
+</body>
+</html>
