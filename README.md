@@ -1,6 +1,7 @@
 # Doña Lú Coffee · Reportes de campañas
 
 Cliente: **Doña Lú Coffee** (Diana Zamudio, Nicolás Rivera) · Finca Danubio, Arabia, Risaralda · Agencia: We Rock.
+En línea: https://werockagencia.github.io/donalu-reportes/ (repo público, noindex).
 Cuenta publicitaria Meta: Doña Lú Coffee (1466893352049572) · WhatsApp de ventas 322 470 2667.
 
 ## Reportes
